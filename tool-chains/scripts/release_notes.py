@@ -91,6 +91,19 @@ def format_author(commit: dict) -> str:
     return (commit.get("commit", {}).get("author", {}).get("name") or "未知提交者").strip()
 
 
+def repo_owner_login(repo: str) -> str:
+    data = gh_json(f"repos/{repo}") or {}
+    return str((data.get("owner") or {}).get("login") or "").casefold()
+
+
+def commit_author_login(commit: dict) -> str:
+    author = commit.get("author") or {}
+    login = author.get("login")
+    if login:
+        return str(login).casefold()
+    return str((commit.get("commit", {}).get("author", {}).get("name") or "")).casefold()
+
+
 def collect_sources(repo: str, sha: str, files: list[dict]) -> list[dict[str, str]]:
     sources: OrderedDict[str, dict[str, str]] = OrderedDict()
     for item in files:
@@ -178,6 +191,8 @@ def render_update_section(
     message = (commit.get("commit", {}).get("message") or "").strip()
     subject = message.splitlines()[0] if message else sha
     author = format_author(commit)
+    owner = repo_owner_login(repo)
+    author_is_owner = bool(owner) and commit_author_login(commit) == owner
     short_sha = sha[:7]
     commit_url = f"https://github.com/{repo}/commit/{sha}"
 
@@ -205,6 +220,7 @@ def render_update_section(
 
     sources = collect_sources(repo, sha, files)
     lines += ["", "### 来源与致谢", ""]
+    thanks_parts: list[str] = []
     if sources:
         lines.append("- **来源**：")
         for source in sources:
@@ -215,23 +231,27 @@ def render_update_section(
                 detail_parts.append(f"许可 {source['license']}")
             detail = f"（{'；'.join(detail_parts)}）" if detail_parts else ""
             lines.append(f"  - {source['upstream']}{detail}")
-        thanks_parts = []
+        source_thanks = []
         for source in sources:
             upstream = source["upstream"]
             source_author = source.get("author")
+            if source_author and source_author.casefold() == owner:
+                continue
             if source_author:
-                thanks_parts.append(f"{upstream} 的作者 {source_author} 及维护者")
+                source_thanks.append(f"{upstream} 的作者 {source_author} 及维护者")
             else:
-                thanks_parts.append(f"{upstream} 的作者与维护者")
-        thanks = "感谢 " + "、".join(thanks_parts) + "的无私分享"
-        thanks += f"；感谢本次提交者 {author} 的整理与贡献。"
+                source_thanks.append(f"{upstream} 的作者与维护者")
+        if source_thanks:
+            thanks_parts.append("感谢 " + "、".join(source_thanks) + "的无私分享")
     else:
         lines.append(
             f"- **来源**：本次更新由本仓库提交者 {author} 提交；"
             "未检测到新增外部来源标注，如涉及第三方内容请以对应目录 `SOURCE.md` / `README.md` 为准。"
         )
-        thanks = f"感谢本次提交者 {author} 的整理与贡献。"
-    lines.append(f"- **致谢**：{thanks}")
+    if not author_is_owner:
+        thanks_parts.append(f"感谢本次提交者 {author} 的整理与贡献")
+    if thanks_parts:
+        lines.append("- **致谢**：" + "；".join(thanks_parts) + "。")
     return "\n".join(lines).rstrip()
 
 

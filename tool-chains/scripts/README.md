@@ -8,7 +8,7 @@
 | `validate_repo.py` | 校验目录结构、文件名、体积、重复文件、README 索引与开源项目数据 | 提交 PR 前；GitHub Actions 自动运行 |
 | `upload.py` | 上传脚本：扫描 `upload/`，按提示把资料归位并更新索引 | 批量上传资料时 |
 | `easy_pr.py` | 交互式贡献助手：单文件/指定目录导入、更新索引，可选创建分支/提交/PR | 单文件或指定目录贡献时 |
-| `release_notes.py` | 生成 Release 更新说明：更新内容、变更范围、来源与致谢、分类下载表 | `package-release` 工作流发布时 |
+| `release_notes.py` | 生成 Release 更新说明：更新内容、变更范围、来源与致谢、分类下载表；不感谢仓库所有者，仅感谢外部来源作者与其他贡献者 | `package-release` 工作流发布时 |
 
 ## 常用命令
 
