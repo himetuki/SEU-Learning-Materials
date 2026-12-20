@@ -198,10 +198,19 @@ jobs:
     if: ${{ needs.prepare.outputs.tag != '' }}
     runs-on: ubuntu-latest
     steps:
-      - name: Write Chinese category links
+      - name: Checkout release notes script
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.prepare.outputs.target_sha }}
+          fetch-depth: 1
+          sparse-checkout: tool-chains/scripts
+
+      - name: Write release notes and category links
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.prepare.outputs.tag }}
+          TARGET_SHA: ${{ needs.prepare.outputs.target_sha }}
+          CATEGORIES: ${{ needs.prepare.outputs.categories }}
           PREVIOUS_TAG: ${{ needs.prepare.outputs.previous_tag }}
         run: |
           set -euo pipefail
@@ -211,32 +220,14 @@ jobs:
             --pattern '*.manifest.tsv' \
             --dir manifests \
             --clobber
-          {
-            echo "# 课程分类分发包"
-            echo
-            echo "每个授课分类一个独立压缩包；超过 2 GB 的分类按子分类再拆包。点击中文名下载。"
-            echo
-            echo "| 中文名 | 下载 |"
-            echo "| --- | --- |"
-            slugs=(jiruanzhi wangan dianziyuxinxi wuli shuxue jixie zidonghua jichengdianlu nenghuan mayuan dianqi tongshi waiguoyu jiaowuchu yanjiushengyuan faxueyuan gongjuyumuban)
-            for slug in "${slugs[@]}"; do
-              f="manifests/${slug}.manifest.tsv"
-              [ -f "$f" ] || continue
-              while IFS='|' read -r asset label; do
-                [ -n "$asset" ] || continue
-                link="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${asset}"
-                echo "| [${label}](${link}) | 单包 |"
-              done < "$f"
-            done
-            echo
-            echo '> `网安`、`机械` 的细分项同样按子分类独立打包；不是整仓分片。'
-            echo
-            echo '> 每个分发包内含 `LICENSE`、`LICENSE-SCOPE.md` 与 `LICENSES/`。'
-            if [ -n "$PREVIOUS_TAG" ]; then
-              echo
-              echo "> 本次仅重打包有改动的分类；未改动分类可复用上一 Release：[${PREVIOUS_TAG}](https://github.com/${GITHUB_REPOSITORY}/releases/tag/${PREVIOUS_TAG})。"
-            fi
-          } > notes.md
+          python3 tool-chains/scripts/release_notes.py \
+            --repo "$GITHUB_REPOSITORY" \
+            --sha "$TARGET_SHA" \
+            --categories "$CATEGORIES" \
+            --tag "$TAG" \
+            --previous-tag "${PREVIOUS_TAG:-}" \
+            --manifests-dir manifests \
+            --output notes.md
           cat notes.md
           gh release edit "$TAG" \
             --repo "$GITHUB_REPOSITORY" \
