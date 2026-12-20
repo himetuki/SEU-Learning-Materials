@@ -65,6 +65,17 @@
 
 新增 MIT 许可证文本见 [`LICENSES/MIT.txt`](LICENSES/MIT.txt)。第三方项目目录内的原始 `LICENSE` 与 README 保持不变。
 
+## 新增第三方项目（2026-12-20）
+
+本次从 [karlzhu07/SEU-Learning-Resources](https://github.com/karlzhu07/SEU-Learning-Resources) 拉取的课程内容不并入 AGPL-3.0：
+
+| 项目 | 许可 | 处理 |
+| --- | --- | --- |
+| karlzhu07/SEU-Learning-Resources | CC BY-NC-SA 4.0（见 `Course-Sharing/教务处/来源说明/SEU-Learning-Resources/LICENSE`） | 已按授课学院引用并拉取到 `计软智/C++`、`数学/工科数分`、`数学/工科高等代数`、`通识/世界多元音乐鉴赏`；保留原作者 P1gZzz 署名与版权声明，仅限非商业使用，不得按 AGPL-3.0/GPL-3.0 再许可 |
+
+- 上游提交：`6f26d72807a9622d244810d5dc8e1b131ae45d21`；上游 `README.md` 与 `LICENSE` 原样归档于 `Course-Sharing/教务处/来源说明/SEU-Learning-Resources/`。
+- 各落位目录附 `SOURCE.md` 标注来源、版权与许可；上游许可仅覆盖上传者有权许可的内容，第三方试卷/课件等仍按原权利人主张。
+
 ## 本地自有学习资料（2026-12-14）
 
 以下资料为维护者本人整理、已脱敏的学习资料，按 **AGPL-3.0** 授权；不包含本次新增第三方项目的内容：

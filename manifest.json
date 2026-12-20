@@ -9,9 +9,9 @@
   "last_update": "2026-12-16",
   "totals": {
     "categories": 17,
-    "courses": 112,
-    "files": 8103,
-    "bytes": 12568796631
+    "courses": 114,
+    "files": 8152,
+    "bytes": 12587293333
   },
   "categories": [
     {
@@ -29,19 +29,19 @@
     {
       "name": "教务处",
       "courses": 5,
-      "files": 63,
-      "last_update": "2024-02-21"
+      "files": 66,
+      "last_update": "2026-11-17"
     },
     {
       "name": "数学",
-      "courses": 11,
-      "files": 314,
-      "last_update": "2024-02-20"
+      "courses": 12,
+      "files": 337,
+      "last_update": "2026-11-17"
     },
     {
       "name": "机械",
       "courses": 31,
-      "files": 1422,
+      "files": 1418,
       "last_update": "2026-12-16"
     },
     {
@@ -53,13 +53,13 @@
     {
       "name": "物理",
       "courses": 3,
-      "files": 141,
+      "files": 143,
       "last_update": "2024-02-21"
     },
     {
       "name": "电子与信息",
       "courses": 27,
-      "files": 635,
+      "files": 639,
       "last_update": "2023-03-20"
     },
     {
@@ -95,14 +95,14 @@
     {
       "name": "计软智",
       "courses": 14,
-      "files": 1866,
-      "last_update": "2023-08-12"
+      "files": 1883,
+      "last_update": "2026-11-17"
     },
     {
       "name": "通识",
-      "courses": 1,
-      "files": 1,
-      "last_update": "2018-10-17"
+      "courses": 2,
+      "files": 3,
+      "last_update": "2026-11-17"
     },
     {
       "name": "集成电路",
@@ -113,7 +113,7 @@
     {
       "name": "马院",
       "courses": 5,
-      "files": 50,
+      "files": 52,
       "last_update": "2024-02-20"
     }
   ],
@@ -148,6 +148,14 @@
         "SEU-SME-2-a.zip",
         "SEU-SME-2-b.zip"
       ]
+    },
+    {
+      "name": "karlzhu07/SEU-Learning-Resources",
+      "url": "https://github.com/karlzhu07/SEU-Learning-Resources",
+      "archive": "Course-Sharing/教务处/来源说明/SEU-Learning-Resources",
+      "last_update": "2026-11-17",
+      "license": "CC BY-NC-SA 4.0",
+      "branches": 1
     }
   ],
   "courses": [
@@ -175,9 +183,9 @@
     {
       "college": "教务处",
       "name": "来源说明",
-      "files": 24,
-      "bytes": 1864249,
-      "last_update": "2024-02-21"
+      "files": 27,
+      "bytes": 1889867,
+      "last_update": "2026-11-17"
     },
     {
       "college": "教务处",
@@ -196,8 +204,8 @@
     {
       "college": "数学",
       "name": "几何与代数",
-      "files": 7,
-      "bytes": 2920004,
+      "files": 8,
+      "bytes": 2920674,
       "last_update": "2018-10-18"
     },
     {
@@ -210,9 +218,16 @@
     {
       "college": "数学",
       "name": "工科数分",
-      "files": 91,
-      "bytes": 150924756,
-      "last_update": "2023-03-20"
+      "files": 98,
+      "bytes": 165267501,
+      "last_update": "2026-11-17"
+    },
+    {
+      "college": "数学",
+      "name": "工科高等代数",
+      "files": 12,
+      "bytes": 3337933,
+      "last_update": "2026-11-17"
     },
     {
       "college": "数学",
@@ -238,15 +253,15 @@
     {
       "college": "数学",
       "name": "概率论",
-      "files": 37,
-      "bytes": 51563270,
+      "files": 38,
+      "bytes": 51564209,
       "last_update": "2024-02-20"
     },
     {
       "college": "数学",
       "name": "线性代数",
-      "files": 23,
-      "bytes": 27061321,
+      "files": 24,
+      "bytes": 27062094,
       "last_update": "2023-03-20"
     },
     {
@@ -259,8 +274,8 @@
     {
       "college": "数学",
       "name": "高等数学",
-      "files": 9,
-      "bytes": 145419601,
+      "files": 10,
+      "bytes": 145420274,
       "last_update": "2018-10-18"
     },
     {
@@ -329,8 +344,8 @@
     {
       "college": "机械",
       "name": "机器人实验",
-      "files": 30,
-      "bytes": 16748112,
+      "files": 26,
+      "bytes": 16388501,
       "last_update": "2026-12-13"
     },
     {
@@ -490,15 +505,15 @@
     {
       "college": "物理",
       "name": "大学物理",
-      "files": 107,
-      "bytes": 625836180,
+      "files": 108,
+      "bytes": 625836841,
       "last_update": "2024-02-21"
     },
     {
       "college": "物理",
       "name": "大学物理实验",
-      "files": 18,
-      "bytes": 34864446,
+      "files": 19,
+      "bytes": 34865147,
       "last_update": "2024-02-21"
     },
     {
@@ -525,8 +540,8 @@
     {
       "college": "电子与信息",
       "name": "信号与系统",
-      "files": 21,
-      "bytes": 61024931,
+      "files": 22,
+      "bytes": 61026291,
       "last_update": "2023-03-20"
     },
     {
@@ -588,8 +603,8 @@
     {
       "college": "电子与信息",
       "name": "数字集成电路设计",
-      "files": 24,
-      "bytes": 47449559,
+      "files": 25,
+      "bytes": 47450410,
       "last_update": "2023-03-20"
     },
     {
@@ -672,15 +687,15 @@
     {
       "college": "电子与信息",
       "name": "电路实验",
-      "files": 9,
-      "bytes": 7863009,
+      "files": 10,
+      "bytes": 7863816,
       "last_update": "2023-03-20"
     },
     {
       "college": "电子与信息",
       "name": "通信原理",
-      "files": 28,
-      "bytes": 71385875,
+      "files": 29,
+      "bytes": 71386675,
       "last_update": "2023-03-20"
     },
     {
@@ -798,15 +813,15 @@
     {
       "college": "计软智",
       "name": "C++",
-      "files": 171,
-      "bytes": 140250268,
-      "last_update": "2023-08-12"
+      "files": 181,
+      "bytes": 140341097,
+      "last_update": "2026-11-17"
     },
     {
       "college": "计软智",
       "name": "IO实验",
-      "files": 46,
-      "bytes": 1859844,
+      "files": 47,
+      "bytes": 1860494,
       "last_update": "2019-10-24"
     },
     {
@@ -833,22 +848,22 @@
     {
       "college": "计软智",
       "name": "微机实验",
-      "files": 4,
-      "bytes": 13994184,
+      "files": 5,
+      "bytes": 13994973,
       "last_update": "2023-03-20"
     },
     {
       "college": "计软智",
       "name": "操作系统",
-      "files": 5,
-      "bytes": 825776,
+      "files": 6,
+      "bytes": 827127,
       "last_update": "2019-10-24"
     },
     {
       "college": "计软智",
       "name": "数据结构",
-      "files": 109,
-      "bytes": 93837822,
+      "files": 110,
+      "bytes": 93839354,
       "last_update": "2019-10-24"
     },
     {
@@ -861,22 +876,22 @@
     {
       "college": "计软智",
       "name": "计算机组成原理",
-      "files": 77,
-      "bytes": 93256422,
+      "files": 78,
+      "bytes": 93258031,
       "last_update": "2020-09-30"
     },
     {
       "college": "计软智",
       "name": "计算机网络",
-      "files": 30,
-      "bytes": 110254774,
+      "files": 31,
+      "bytes": 110256611,
       "last_update": "2019-10-24"
     },
     {
       "college": "计软智",
       "name": "软件工程",
-      "files": 9,
-      "bytes": 12432929,
+      "files": 10,
+      "bytes": 12433611,
       "last_update": "2019-10-24"
     },
     {
@@ -895,6 +910,13 @@
     },
     {
       "college": "通识",
+      "name": "世界多元音乐鉴赏",
+      "files": 2,
+      "bytes": 1040469,
+      "last_update": "2026-11-17"
+    },
+    {
+      "college": "通识",
       "name": "选修",
       "files": 1,
       "bytes": 1833,
@@ -903,8 +925,8 @@
     {
       "college": "马院",
       "name": "习概",
-      "files": 11,
-      "bytes": 61789976,
+      "files": 12,
+      "bytes": 61790871,
       "last_update": "2024-02-20"
     },
     {
@@ -924,8 +946,8 @@
     {
       "college": "马院",
       "name": "毛概",
-      "files": 18,
-      "bytes": 10714247,
+      "files": 19,
+      "bytes": 10715386,
       "last_update": "2023-03-20"
     },
     {

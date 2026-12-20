@@ -49,9 +49,17 @@
 | [preminstrel/awesome-seu](https://github.com/preminstrel/awesome-seu) | 课程资料主库 | `Course-Sharing/教务处/来源说明/awesome-seu/` | 2023-03-20 |
 | [himetuki/SEU-Learning-Materials（原 SEU_In_Books）](https://github.com/himetuki/SEU-Learning-Materials) | 机械学习资料、C++ 实验代码（3 个分支） | `Course-Sharing/教务处/来源说明/SEU_In_Books/` | 2024-02-21 |
 | [zjdx1998/seucourseshare](https://github.com/zjdx1998/seucourseshare) | 各学院课程资料（10 个分支） | `Course-Sharing/教务处/来源说明/seucourseshare/` | 2020-09-30 |
+| [karlzhu07/SEU-Learning-Resources](https://github.com/karlzhu07/SEU-Learning-Resources) | 大一上课程笔记、习题、源码与课程论文（CC BY-NC-SA 4.0） | `Course-Sharing/教务处/来源说明/SEU-Learning-Resources/` | 2026-11-17 |
 | [Release 2024-02-20](https://github.com/himetuki/SEU-Learning-Materials/releases/tag/zip) | 机械大二上/下补充资料（a/b zip） | `Course-Sharing/教务处/来源说明/Release-2024-02-20/` | 2024-02-20 |
 
-三个来源仓库的课程资料已合并到 `Course-Sharing/`；原顶层仓库目录不再保留，README、许可证、分支说明归档在 `Course-Sharing/教务处/来源说明/`，`.git` 历史归档在 `tool-chains/source-git/`。
+上述来源仓库的课程资料已合并到 `Course-Sharing/`（按授课学院归类）；原顶层仓库目录不再保留，README、许可证、分支说明归档在 `Course-Sharing/教务处/来源说明/`，`.git` 历史归档在 `tool-chains/source-git/`。
+
+### 2026-12-20 新增来源：引用与拉取
+
+- **来源**：[karlzhu07/SEU-Learning-Resources](https://github.com/karlzhu07/SEU-Learning-Resources)（作者 P1gZzz，`CC BY-NC-SA 4.0`）。
+- **引用**：根 README、对应分类/课程 README、各落位目录 `SOURCE.md` 与 `Course-Sharing/教务处/来源说明/SEU-Learning-Resources/` 均已标注来源与许可。
+- **拉取**：已按授课学院合并到 `Course-Sharing/计软智/C++/第一学期/复习整理/`、`Course-Sharing/数学/工科数分/第一学期/复习整理/`，并新建 `Course-Sharing/数学/工科高等代数/` 与 `Course-Sharing/通识/世界多元音乐鉴赏/`。
+- **许可**：拉取内容保留 `CC BY-NC-SA 4.0`，仅限非商业目的；须保留署名、版权与许可声明，改编须相同方式共享，不纳入本仓库 `AGPL-3.0` 再许可。
 
 ---
 
@@ -257,6 +265,7 @@ python tool-chains/scripts/upload.py
 
 - **AGPL-3.0**：本仓库维护者原创的脚本、工具链、GitHub Actions、文档、索引与元数据，以及维护者拥有著作权的原创资料；
 - **GPL-3.0**：来自 `preminstrel/awesome-seu` 的 GPL3 内容，以及此前按 GPL3 分发且维护者有权继续授权的部分；
+- **CC BY-NC-SA 4.0**：`karlzhu07/SEU-Learning-Resources` 的拉取内容保留原许可（见 `Course-Sharing/教务处/来源说明/SEU-Learning-Resources/LICENSE`），仅限非商业使用，不纳入 AGPL-3.0/GPL-3.0 再许可；
 - **第三方课程素材**：教材、课件、试卷、图片、软件等版权归原作者/出版社/教师所有，不在 AGPL3/GPL3 再许可范围内；
 - **CC0 / 无许可证来源**：`SEU_In_Books` 源分支的 CC0 声明继续有效；`seucourseshare` 无许可证，本仓库不对其再许可。
 

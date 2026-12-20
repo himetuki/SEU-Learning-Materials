@@ -2,7 +2,7 @@
 
 | 课程 | 来源数 | 最后更新 | 文件数 |
 | --- | ---: | --- | ---: |
-| C++ | 5 | 2023-08-12 | 172 |
+| C++ | 6 | 2026-11-17 | 181 |
 | IO实验 | 1 | 2019-10-24 | 47 |
 | SEUCSE_undergraduate_materials | 0 | — | 1027 |
 | UML | 1 | 2019-10-24 | 29 |
@@ -20,6 +20,7 @@
 ## 外部来源引用
 
 - [SEUCSE_undergraduate_materials](https://github.com/MoonOutCloudBack/SEUCSE_undergraduate_materials)（MIT）：已落地到 `SEUCSE_undergraduate_materials/`。
+- [SEU-Learning-Resources](https://github.com/karlzhu07/SEU-Learning-Resources)（CC BY-NC-SA 4.0）：已引用并拉取到 `C++/第一学期/复习整理/`。
 - [SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity)（无许可证）：未入库。
 - [SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework)（无许可证）：未入库。
 - [SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork)（无许可证）：未入库。

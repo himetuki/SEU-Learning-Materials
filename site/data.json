@@ -9,11 +9,11 @@
   },
   "stats": {
     "categories": 17,
-    "courses": 265,
-    "internal_courses": 112,
+    "courses": 267,
+    "internal_courses": 114,
     "external_courses": 153,
-    "files": 8119,
-    "bytes": 12568456669,
+    "files": 8152,
+    "bytes": 12587293333,
     "human_bytes": "11.7 GB"
   },
   "categories": [
@@ -32,14 +32,14 @@
     {
       "name": "教务处",
       "courses": 5,
-      "files": 63,
-      "last_update": "2024-02-21"
+      "files": 66,
+      "last_update": "2026-11-17"
     },
     {
       "name": "数学",
-      "courses": 26,
-      "files": 318,
-      "last_update": "2026-11-07"
+      "courses": 27,
+      "files": 337,
+      "last_update": "2026-11-17"
     },
     {
       "name": "机械",
@@ -98,14 +98,14 @@
     {
       "name": "计软智",
       "courses": 74,
-      "files": 1874,
-      "last_update": "2026-07-03"
+      "files": 1883,
+      "last_update": "2026-11-17"
     },
     {
       "name": "通识",
-      "courses": 5,
-      "files": 1,
-      "last_update": "2025-07-03"
+      "courses": 6,
+      "files": 3,
+      "last_update": "2026-11-17"
     },
     {
       "name": "集成电路",
@@ -226,20 +226,21 @@
       "id": "教务处-来源说明",
       "name": "来源说明",
       "college": "教务处",
-      "files": 24,
-      "bytes": 1864259,
+      "files": 27,
+      "bytes": 1889867,
       "human_bytes": "1.8 MB",
-      "last_update": "2024-02-21",
+      "last_update": "2026-11-17",
       "subdirs": [
         "Release-2024-02-20",
+        "SEU-Learning-Resources",
         "SEU_In_Books",
         "awesome-seu",
         "seucourseshare"
       ],
       "exts": {
-        ".md": 15,
+        ".md": 17,
+        "(无扩展名)": 4,
         ".png": 4,
-        "(无扩展名)": 3,
         ".json": 1,
         ".pdf": 1
       },
@@ -413,17 +414,17 @@
       "id": "数学-工科数分",
       "name": "工科数分",
       "college": "数学",
-      "files": 91,
-      "bytes": 150924756,
-      "human_bytes": "143.9 MB",
-      "last_update": "2023-03-20",
+      "files": 98,
+      "bytes": 165267501,
+      "human_bytes": "157.6 MB",
+      "last_update": "2026-11-17",
       "subdirs": [
         "第一学期",
         "第二学期"
       ],
       "exts": {
-        ".pdf": 88,
-        ".md": 3
+        ".pdf": 91,
+        ".md": 7
       },
       "path": "Course-Sharing/数学/工科数分",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E6%95%B0%E5%88%86",
@@ -473,6 +474,27 @@
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“工科数学分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学软件学院课程资料"
+    },
+    {
+      "id": "数学-工科高等代数",
+      "name": "工科高等代数",
+      "college": "数学",
+      "files": 12,
+      "bytes": 3337933,
+      "human_bytes": "3.2 MB",
+      "last_update": "2026-11-17",
+      "subdirs": [
+        "笔记",
+        "试卷"
+      ],
+      "exts": {
+        ".pdf": 8,
+        ".md": 4
+      },
+      "path": "Course-Sharing/数学/工科高等代数",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/README.md",
+      "external": false
     },
     {
       "id": "external-数学-Integrated-Circuit-Academy-review-database-数值分析",
@@ -4062,10 +4084,10 @@
       "id": "计软智-C++",
       "name": "C++",
       "college": "计软智",
-      "files": 172,
-      "bytes": 140251188,
+      "files": 181,
+      "bytes": 140341097,
       "human_bytes": "133.8 MB",
-      "last_update": "2023-08-12",
+      "last_update": "2026-11-17",
       "subdirs": [
         "不同编译器创建并编译C++的方式",
         "第一学期",
@@ -4074,12 +4096,13 @@
         "近年上机题目"
       ],
       "exts": {
-        ".cpp": 97,
+        ".cpp": 102,
         ".pdf": 35,
         ".doc": 26,
+        ".md": 7,
         ".docx": 6,
         ".h": 4,
-        ".md": 4
+        ".txt": 1
       },
       "path": "Course-Sharing/计软智/C++",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/C%2B%2B",
@@ -5725,6 +5748,26 @@
       "repo_description": ":books: 东南大学计算机学院课件"
     },
     {
+      "id": "通识-世界多元音乐鉴赏",
+      "name": "世界多元音乐鉴赏",
+      "college": "通识",
+      "files": 2,
+      "bytes": 1040469,
+      "human_bytes": "1016.1 KB",
+      "last_update": "2026-11-17",
+      "subdirs": [
+        "其他"
+      ],
+      "exts": {
+        ".docx": 1,
+        ".md": 1
+      },
+      "path": "Course-Sharing/通识/世界多元音乐鉴赏",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%80%9A%E8%AF%86/%E4%B8%96%E7%95%8C%E5%A4%9A%E5%85%83%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%80%9A%E8%AF%86/%E4%B8%96%E7%95%8C%E5%A4%9A%E5%85%83%E9%9F%B3%E4%B9%90%E9%89%B4%E8%B5%8F/README.md",
+      "external": false
+    },
+    {
       "id": "external-通识-SEU-AI_Labwork-就业导论",
       "name": "就业导论",
       "college": "通识",
@@ -6305,6 +6348,14 @@
         "SEU-SME-2-a.zip",
         "SEU-SME-2-b.zip"
       ]
+    },
+    {
+      "name": "karlzhu07/SEU-Learning-Resources",
+      "url": "https://github.com/karlzhu07/SEU-Learning-Resources",
+      "archive": "Course-Sharing/教务处/来源说明/SEU-Learning-Resources",
+      "last_update": "2026-11-17",
+      "license": "CC BY-NC-SA 4.0",
+      "branches": 1
     }
   ],
   "releases": [
@@ -6335,6 +6386,6 @@
     "name": "AGPL-3.0",
     "url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/LICENSE",
     "scope_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/LICENSE-SCOPE.md",
-    "summary": "维护者原创内容按 AGPL-3.0；GPL3、CC0、无许可证及第三方资料按 LICENSE-SCOPE 分别适用。"
+    "summary": "维护者原创内容按 AGPL-3.0；GPL3、CC0、CC BY-NC-SA 4.0、无许可证及第三方资料按 LICENSE-SCOPE 分别适用。"
   }
 }

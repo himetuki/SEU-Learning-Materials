@@ -1,9 +1,9 @@
 {
   "root": "Course-Sharing",
   "totals": {
-    "dirs": 112,
-    "files": 8119,
-    "bytes": 12568456669
+    "dirs": 114,
+    "files": 8152,
+    "bytes": 12587293333
   },
   "categories": [
     "外国语",
@@ -62,18 +62,19 @@
     {
       "college": "教务处",
       "name": "来源说明",
-      "files": 24,
-      "bytes": 1864259,
+      "files": 27,
+      "bytes": 1889867,
       "human_bytes": "1.8 MB",
       "exts": {
-        ".md": 15,
+        ".md": 17,
+        "(无扩展名)": 4,
         ".png": 4,
-        "(无扩展名)": 3,
         ".json": 1,
         ".pdf": 1
       },
       "subdirs": [
         "Release-2024-02-20",
+        "SEU-Learning-Resources",
         "SEU_In_Books",
         "awesome-seu",
         "seucourseshare"
@@ -131,16 +132,31 @@
     {
       "college": "数学",
       "name": "工科数分",
-      "files": 91,
-      "bytes": 150924756,
-      "human_bytes": "143.9 MB",
+      "files": 98,
+      "bytes": 165267501,
+      "human_bytes": "157.6 MB",
       "exts": {
-        ".pdf": 88,
-        ".md": 3
+        ".pdf": 91,
+        ".md": 7
       },
       "subdirs": [
         "第一学期",
         "第二学期"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "工科高等代数",
+      "files": 12,
+      "bytes": 3337933,
+      "human_bytes": "3.2 MB",
+      "exts": {
+        ".pdf": 8,
+        ".md": 4
+      },
+      "subdirs": [
+        "笔记",
+        "试卷"
       ]
     },
     {
@@ -1626,16 +1642,17 @@
     {
       "college": "计软智",
       "name": "C++",
-      "files": 172,
-      "bytes": 140251188,
+      "files": 181,
+      "bytes": 140341097,
       "human_bytes": "133.8 MB",
       "exts": {
-        ".cpp": 97,
+        ".cpp": 102,
         ".pdf": 35,
         ".doc": 26,
+        ".md": 7,
         ".docx": 6,
         ".h": 4,
-        ".md": 4
+        ".txt": 1
       },
       "subdirs": [
         "不同编译器创建并编译C++的方式",
@@ -1905,6 +1922,20 @@
       "subdirs": [
         "71115112_余泽晨",
         "zjd"
+      ]
+    },
+    {
+      "college": "通识",
+      "name": "世界多元音乐鉴赏",
+      "files": 2,
+      "bytes": 1040469,
+      "human_bytes": "1016.1 KB",
+      "exts": {
+        ".docx": 1,
+        ".md": 1
+      },
+      "subdirs": [
+        "其他"
       ]
     },
     {

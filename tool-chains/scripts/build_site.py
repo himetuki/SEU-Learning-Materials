@@ -219,7 +219,7 @@ def main() -> int:
             "name": "AGPL-3.0",
             "url": f"{REPO_URL}/blob/master/LICENSE",
             "scope_url": f"{REPO_URL}/blob/master/LICENSE-SCOPE.md",
-            "summary": "维护者原创内容按 AGPL-3.0；GPL3、CC0、无许可证及第三方资料按 LICENSE-SCOPE 分别适用。",
+            "summary": "维护者原创内容按 AGPL-3.0；GPL3、CC0、CC BY-NC-SA 4.0、无许可证及第三方资料按 LICENSE-SCOPE 分别适用。",
         },
     }
     SITE_DIR.mkdir(parents=True, exist_ok=True)
