@@ -7,6 +7,7 @@
 站点数据由脚本从仓库现有内容生成，不手工虚构课程或条目：
 
 - `manifest.json` / `tool-chains/data/catalog.json`：分类、课程、文件数、体积、更新时间
+- `tool-chains/data/search-config.json`：搜索别名、近似课程与排序权重
 - 根 `README.md`：工具、脚本与模板、常用网址、未入库课程项目引用
 - `Course-Sharing/教务处/来源说明/Release-2024-02-20/README.md`：Release 资产说明
 

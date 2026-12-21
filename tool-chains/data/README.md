@@ -1,5 +1,17 @@
 # data 目录说明
 
+## search-config.json
+
+Pages 搜索的别名与近似课程配置。`build_site.py` 读取它并写入 `site/data.json` 的 `search` 字段，前端不硬编码关系。
+
+- `normalization`：文本归一化开关（NFKC、大小写折叠、去空白、去前缀标签、去末尾括注）。
+- `thresholds`：模糊匹配的最小查询长度（`aliasMinQueryLength`、`nearMinQueryLength`）。
+- `ranking.weights`：匹配层级排序权重，默认 `exact > alias > near`。
+- `equivalences`：同一课程的同义/别名组（`terms`）。
+- `approximations`：内容高度相关但非同一课程的近似组（`terms` + `reason`）。
+
+增补别名或近似关系时只改本文件，然后运行 `python tool-chains/scripts/build_site.py` 重建 `site/data.json`。
+
 ## catalog.json
 
 由 `tool-chains/scripts/build_index.py` 自动生成，记录 `Course-Sharing/<分类>/<课程>` 下所有课程目录的：

@@ -194,6 +194,7 @@ python tool-chains/scripts/upload.py
 | [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 未入库 | 图形学实验/教程，无许可证 |
 | [taro3y6947/Integrated-Circuit-Academy-review-database](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无 | 未入库 | 无 README、无许可证 |
 | [open-courseware-cn/seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware) | 无 | 未入库 | 无 README、无许可证 |
+| [leowrs/SEU-English-and-Information](https://github.com/leowrs/SEU-English-and-Information) | CC BY-NC-SA 4.0（文档）/ MIT（代码） | 未入库 | 东南大学「英语 + 信息工程」双学位学习路线图与课程知识库（对应外国语、电子与信息）；仅引用 |
 
 ## 工具、脚本与模板
 

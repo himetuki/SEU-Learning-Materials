@@ -1,3 +1,5 @@
+import { buildSearchIndex, searchCourses } from "./search.js";
+
 const $ = (selector, scope = document) => scope.querySelector(selector);
 const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
 
@@ -7,6 +9,7 @@ const state = {
   query: "",
   sort: "category",
   order: new Map(),
+  searchIndex: null,
 };
 
 const THEME_STORAGE_KEY = "seu-learning-materials-theme";
@@ -207,25 +210,13 @@ function renderCategoryChips() {
 }
 
 function visibleCourses() {
-  const query = state.query.trim().toLowerCase();
-  const list = state.data.courses.filter((course) => {
-    if (state.category !== "全部" && course.college !== state.category) return false;
-    if (!query) return true;
-    const haystack = [course.name, course.college, course.path, ...(course.subdirs || [])].join(" ").toLowerCase();
-    return haystack.includes(query);
+  if (!state.searchIndex) return [];
+  return searchCourses(state.searchIndex, state.data.courses, {
+    category: state.category,
+    query: state.query,
+    sort: state.sort,
+    order: state.order,
   });
-
-  if (state.sort === "category") {
-    list.sort((a, b) => {
-      const order = state.order;
-      return (order.get(a.college) ?? 999) - (order.get(b.college) ?? 999) || a.name.localeCompare(b.name, "zh-CN");
-    });
-  } else if (state.sort === "updated") {
-    list.sort((a, b) => (b.last_update || "").localeCompare(a.last_update || "") || a.name.localeCompare(b.name, "zh-CN"));
-  } else if (state.sort === "files") {
-    list.sort((a, b) => b.files - a.files || a.name.localeCompare(b.name, "zh-CN"));
-  }
-  return list;
 }
 
 function renderCourses() {
@@ -250,9 +241,12 @@ function renderCourses() {
     .map((course) => {
       const external = course.external === true;
       const subdirs = external ? (course.source_path || "") : (course.subdirs || []).slice(0, 4).join(" · ");
+      const matchAttr = state.query.trim()
+        ? ` data-match-tier="${escapeHtml(course.matchTier || "exact")}"`
+        : "";
       const open = external
-        ? `<a class="course-card course-card-external" href="${escapeHtml(course.url)}" target="_blank" rel="noopener noreferrer">`
-        : `<button class="course-card" type="button" data-course-id="${escapeHtml(course.id)}">`;
+        ? `<a class="course-card course-card-external" href="${escapeHtml(course.url)}" target="_blank" rel="noopener noreferrer"${matchAttr}>`
+        : `<button class="course-card" type="button" data-course-id="${escapeHtml(course.id)}"${matchAttr}>`;
       const close = external ? "</a>" : "</button>";
       const meta = external
         ? `<span>外部项目</span><span>${escapeHtml(course.source_name)}</span>`
@@ -370,6 +364,7 @@ async function init() {
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     state.data = await response.json();
     state.order = new Map(state.data.categories.map((category, index) => [category.name, index]));
+    state.searchIndex = buildSearchIndex(state.data);
     setStats(state.data.stats);
     renderCategoryChips();
     renderCourses();

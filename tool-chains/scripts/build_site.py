@@ -12,6 +12,7 @@ REPO = "himetuki/SEU-Learning-Materials"
 REPO_URL = f"https://github.com/{REPO}"
 SITE_URL = "https://himetuki.github.io/SEU-Learning-Materials/"
 SITE_DIR = ROOT / "site"
+SEARCH_CONFIG = ROOT / "tool-chains/data/search-config.json"
 
 
 def human(num: int) -> str:
@@ -121,6 +122,7 @@ def main() -> int:
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     catalog = json.loads((ROOT / "tool-chains/data/catalog.json").read_text(encoding="utf-8"))
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    search_config = json.loads(SEARCH_CONFIG.read_text(encoding="utf-8"))
 
     manifest_courses = {(c.get("college"), c.get("name")): c for c in manifest.get("courses", [])}
     category_order = [c["name"] for c in manifest.get("categories", [])]
@@ -196,6 +198,7 @@ def main() -> int:
         },
         "categories": categories,
         "courses": courses,
+        "search": search_config,
         "references": {
             "unpulled": parse_unpulled(section(readme, "其他未接入课程项目")),
             "tools": parse_links(section(readme, "工具、脚本与模板")),

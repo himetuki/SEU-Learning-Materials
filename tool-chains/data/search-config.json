@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "normalization": {
+    "unicodeNFKC": true,
+    "caseFold": true,
+    "removeWhitespace": true,
+    "stripLeadingBracketTag": true,
+    "stripTrailingParenthetical": true
+  },
+  "thresholds": {
+    "aliasMinQueryLength": 1,
+    "nearMinQueryLength": 2
+  },
+  "ranking": {
+    "weights": {
+      "exact": 3,
+      "alias": 2,
+      "near": 1
+    }
+  },
+  "equivalences": [
+    {
+      "id": "gong-ke-shu-xue-fen-xi",
+      "terms": ["工科数学分析", "工科数分", "工数", "工科数学"]
+    },
+    {
+      "id": "shu-xue-jian-mo",
+      "terms": ["数学建模", "数模"]
+    },
+    {
+      "id": "gao-deng-shu-xue",
+      "terms": ["高等数学", "高数", "高等数学A", "高等数学B", "高数A", "高数B"]
+    },
+    {
+      "id": "gao-deng-shu-xue-shi-yan",
+      "terms": ["高等数学实验", "高数实验"]
+    },
+    {
+      "id": "gong-ke-gao-deng-dai-shu",
+      "terms": ["工科高等代数", "工科高代", "高等代数", "高代"]
+    },
+    {
+      "id": "xian-xing-dai-shu",
+      "terms": ["线性代数", "线代"]
+    },
+    {
+      "id": "ji-he-yu-dai-shu",
+      "terms": ["几何与代数", "几何代数", "几代"]
+    },
+    {
+      "id": "ji-he-yu-dai-shu-shi-yan",
+      "terms": ["几何与代数实验", "几何代数实验", "几代实验"]
+    },
+    {
+      "id": "gai-lv-tong-ji",
+      "terms": ["概率统计", "概率论与数理统计"]
+    },
+    {
+      "id": "fu-bian-han-shu",
+      "terms": ["复变函数", "复变"]
+    },
+    {
+      "id": "shu-xue-wu-li-fang-fa",
+      "terms": ["数学物理方法", "数理方法", "数物"]
+    },
+    {
+      "id": "da-xue-wu-li",
+      "terms": ["大学物理", "大物"]
+    },
+    {
+      "id": "da-xue-wu-li-shi-yan",
+      "terms": ["大学物理实验", "大物实验", "物理实验", "大物实验&课本答案"]
+    },
+    {
+      "id": "mo-ni-dian-lu",
+      "terms": ["模拟电路", "模电", "模拟电子技术"]
+    },
+    {
+      "id": "mo-ni-dian-lu-shi-yan",
+      "terms": ["模拟电路实验", "模电实验"]
+    },
+    {
+      "id": "shu-zi-dian-lu",
+      "terms": ["数字电路", "数电", "数字电子技术", "数字逻辑电路"]
+    },
+    {
+      "id": "shu-zi-luo-ji-dian-lu-shi-yan",
+      "terms": ["数字逻辑电路实验", "数电实验", "数字电路实验"]
+    },
+    {
+      "id": "xin-hao-yu-xi-tong",
+      "terms": ["信号与系统", "信号"]
+    },
+    {
+      "id": "dian-ci-chang-li-lun",
+      "terms": ["电磁场理论", "电磁场", "电磁场与电磁波"]
+    },
+    {
+      "id": "tong-xin-dian-zi-xian-lu",
+      "terms": ["通信电子线路", "通信电子电路"]
+    },
+    {
+      "id": "tong-xin-yuan-li",
+      "terms": ["通信原理", "通原", "通信原理（双语）"]
+    },
+    {
+      "id": "wei-ji-yuan-li",
+      "terms": ["微机原理", "微机", "微机系统与接口"]
+    },
+    {
+      "id": "ji-suan-ji-zu-cheng-yuan-li",
+      "terms": ["计算机组成原理", "计组", "计算机组织与结构", "计算机组织与体系结构性能设计", "计算机组织与结构II"]
+    },
+    {
+      "id": "shu-ju-jie-gou",
+      "terms": ["数据结构", "数据结构与算法"]
+    },
+    {
+      "id": "cao-zuo-xi-tong",
+      "terms": ["操作系统", "OS", "OS实验"]
+    },
+    {
+      "id": "ruan-jian-gong-cheng",
+      "terms": ["软件工程", "软件工程导论"]
+    },
+    {
+      "id": "mian-xiang-dui-xiang-cheng-xu-she-ji",
+      "terms": ["面向对象程序设计(2)", "面向对象程序设计2", "面向对象程序设计", "OOP"]
+    },
+    {
+      "id": "cpp",
+      "terms": ["C++", "C++程序设计", "C++上", "C++下", "CPP", "C加加", "程序设计", "程序设计及语言", "程序设计语言基础(C++)"]
+    },
+    {
+      "id": "suan-fa-fen-xi-yu-she-ji",
+      "terms": ["算法分析与设计", "算法设计与分析"]
+    },
+    {
+      "id": "ji-suan-ji-wang-luo",
+      "terms": ["计算机网络", "计网"]
+    },
+    {
+      "id": "gong-cheng-zhi-tu",
+      "terms": ["工程制图", "工程图学"]
+    },
+    {
+      "id": "ji-xie-yuan-li",
+      "terms": ["机械原理", "机械设计原理"]
+    },
+    {
+      "id": "dian-gong-dian-zi-xue-xia",
+      "terms": ["电工电子学（下）", "电工电子学下", "电工学（下）", "电工学下"]
+    },
+    {
+      "id": "dian-gong-dian-zi-xue-xia-shi-yan",
+      "terms": ["电工电子学（下）实验", "电工电子学下实验", "电工学（下）实验", "电工学下实验"]
+    },
+    {
+      "id": "dian-zi-dian-lu-zong-he-shi-yan",
+      "terms": ["电子电路综合实验", "通电实验"]
+    },
+    {
+      "id": "zi-dong-kong-zhi-yuan-li",
+      "terms": ["自动控制原理", "自控原理", "自控原理上(经典部分)", "自控原理下(现代部分)", "自控原理II", "自控原理上", "自控原理下"]
+    },
+    {
+      "id": "ma-yuan",
+      "terms": ["马原", "马克思主义基本原理"]
+    },
+    {
+      "id": "mao-gai",
+      "terms": ["毛概", "毛泽东思想和中国特色社会主义理论体系概论"]
+    },
+    {
+      "id": "xi-gai",
+      "terms": ["习概", "习近平新时代中国特色社会主义思想概论"]
+    },
+    {
+      "id": "xing-shi-yu-zheng-ce",
+      "terms": ["形势与政策", "形势与政策（下）", "形策"]
+    },
+    {
+      "id": "ren-zhi-dao-lun",
+      "terms": ["人智导论", "人工智能导论"]
+    },
+    {
+      "id": "ren-gong-zhi-neng",
+      "terms": ["人工智能", "AI"]
+    },
+    {
+      "id": "ji-qi-xue-xi",
+      "terms": ["机器学习", "ML"]
+    },
+    {
+      "id": "ji-suan-ji-shi-jue",
+      "terms": ["计算机视觉", "CV"]
+    },
+    {
+      "id": "zi-ran-yu-yan-chu-li",
+      "terms": ["自然语言处理", "NLP"]
+    },
+    {
+      "id": "shu-ju-ku",
+      "terms": ["数据库", "DB"]
+    }
+  ],
+  "approximations": [
+    {
+      "id": "shu-zhi-fen-xi-vs-ji-suan-fang-fa",
+      "terms": ["数值分析", "计算方法"],
+      "reason": "数值分析与计算方法内容高度相近，但属于不同课程，按近似召回。"
+    },
+    {
+      "id": "gai-lv-lun-vs-gai-lv-tong-ji",
+      "terms": ["概率论", "概率统计"],
+      "reason": "概率论与概率统计内容高度重合但并非同一课程，按近似召回。"
+    },
+    {
+      "id": "gong-ke-shu-xue-fen-xi-vs-gao-deng-shu-xue",
+      "terms": ["工科数学分析", "高等数学"],
+      "reason": "工科数分与高等数学为不同课程，内容相近，按近似召回。"
+    },
+    {
+      "id": "bian-yi-yuan-li-vs-bian-yi-fang-fa",
+      "terms": ["编译原理", "编译方法"],
+      "reason": "编译原理与编译方法主题相近但课程名称不同，按近似召回。"
+    },
+    {
+      "id": "shu-ju-jie-gou-family",
+      "terms": ["数据结构", "数据结构基础", "高级数据结构"],
+      "reason": "数据结构、数据结构基础与高级数据结构层次不同，内容相关，按近似召回。"
+    },
+    {
+      "id": "zui-you-hua-family",
+      "terms": ["最优化理论与技术", "凸优化", "优化方法", "优化方法及最优控制"],
+      "reason": "优化类课程主题交叉但并非同一门课，按近似召回。"
+    },
+    {
+      "id": "ruan-jian-ti-xi-family",
+      "terms": ["软件结构与体系设计", "软件体系结构", "软件系统设计"],
+      "reason": "软件体系结构与系统设计类课程内容相关但不等价，按近似召回。"
+    },
+    {
+      "id": "ruan-jian-ce-shi-family",
+      "terms": ["软件测试", "软件测试及应用"],
+      "reason": "软件测试与软件测试及应用层次不同，按近似召回。"
+    },
+    {
+      "id": "tu-xiang-yu-shi-jue-family",
+      "terms": ["数字图像处理", "计算机视觉"],
+      "reason": "数字图像处理与计算机视觉内容重叠但并非同一课程，按近似召回。"
+    },
+    {
+      "id": "ji-suan-ji-wang-luo-family",
+      "terms": ["计算机网络", "计算机网络概论", "计算机网络及应用", "计算机网络体系结构"],
+      "reason": "计算机网络类课程层次与范围不同，按近似召回。"
+    },
+    {
+      "id": "dian-lu-family",
+      "terms": ["电路", "电路基础"],
+      "reason": "电路与电路基础名称相近但并非完全等价，按近似召回。"
+    },
+    {
+      "id": "zhi-shi-gong-cheng-vs-zhi-shi-tu-pu",
+      "terms": ["知识工程", "知识图谱"],
+      "reason": "知识工程与知识图谱内容相关但并非同一门课，按近似召回。"
+    },
+    {
+      "id": "ren-gong-zhi-neng-family",
+      "terms": ["人工智能", "机器学习", "模式识别"],
+      "reason": "人工智能、机器学习与模式识别内容高度交叉但不等价，按近似召回。"
+    }
+  ]
+}
